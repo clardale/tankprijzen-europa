@@ -73,6 +73,8 @@ frankrijk,2026-12-09,benzine_95,1.914,9351
 frankrijk,2026-12-09,diesel,1.999,9545
 frankrijk,2026-12-10,benzine_95,1.909,9407
 frankrijk,2026-12-10,diesel,1.999,9564
+frankrijk,2026-12-11,benzine_95,1.909,9403
+frankrijk,2026-12-11,diesel,1.998,9591
 spanje,2026-11-04,benzine_95,1.725,10908
 spanje,2026-11-04,diesel,1.919,11246
 spanje,2026-11-05,benzine_95,1.719,10909
@@ -135,6 +137,8 @@ spanje,2026-12-08,benzine_95,1.489,10993
 spanje,2026-12-08,diesel,1.714,11332
 spanje,2026-12-09,benzine_95,1.485,10981
 spanje,2026-12-09,diesel,1.709,11315
+spanje,2026-12-11,benzine_95,1.475,10973
+spanje,2026-12-11,diesel,1.689,11313
 portugal,2026-11-04,benzine_95,2.064,3119
 portugal,2026-11-04,diesel,2.292,2957
 portugal,2026-11-05,benzine_95,2.064,3053
@@ -209,6 +213,8 @@ portugal,2026-12-09,benzine_95,1.914,3100
 portugal,2026-12-09,diesel,2.064,2942
 portugal,2026-12-10,benzine_95,1.914,2970
 portugal,2026-12-10,diesel,2.068,2811
+portugal,2026-12-11,benzine_95,1.914,2954
+portugal,2026-12-11,diesel,2.066,2792
 oostenrijk,2026-11-04,diesel,2.139,1591
 oostenrijk,2026-11-05,diesel,2.139,1600
 oostenrijk,2026-11-06,diesel,2.099,1560
@@ -275,6 +281,8 @@ oostenrijk,2026-12-09,benzine_95,1.614,1581
 oostenrijk,2026-12-09,diesel,1.926,1802
 oostenrijk,2026-12-10,benzine_95,1.629,1583
 oostenrijk,2026-12-10,diesel,1.937,1770
+oostenrijk,2026-12-11,benzine_95,1.619,1587
+oostenrijk,2026-12-11,diesel,1.929,1761
 italie,2026-12-02,benzine_95,1.9,21114
 italie,2026-12-02,diesel,2.18,21088
 italie,2026-12-03,benzine_95,1.9,21114
@@ -293,3 +301,5 @@ italie,2026-12-09,benzine_95,1.889,21046
 italie,2026-12-09,diesel,2.168,21017
 italie,2026-12-10,benzine_95,1.885,21050
 italie,2026-12-10,diesel,2.165,21019
+italie,2026-12-11,benzine_95,1.884,21043
+italie,2026-12-11,diesel,2.16,21010
