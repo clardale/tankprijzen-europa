@@ -1,6 +1,6 @@
 # Tankprijzen Europa: middelste literprijs per land en dag
 
-Per land (Frankrijk, Spanje, Portugal, Oostenrijk, Italië), dag en brandstof (diesel, benzine 95) de middelste
+Per land (Frankrijk, Spanje, Portugal, Italië), dag en brandstof (diesel, benzine 95) de middelste
 literprijs van alle pompen die die dag meldden, plus het aantal pompen. Voor wie met de vakantie of een
 grensrit wil weten wat tanken elders kost. Reeks sinds 4 november 2026, elke dag aangevuld.
 
@@ -20,5 +20,10 @@ for r in rijen:
     if r["dag"] == laatste and r["brandstof"] == "diesel":
         print(r["land"], r["mediaan_euro_per_liter"])
 ```
+
+Altijd de nieuwste cijfers, met grafiek en uitleg: <https://data.clardale.com/tankprijzen>.
+
+Oostenrijk staat er sinds 23 december 2026 niet meer in. We hebben de bron (E-Control) gevraagd of we de
+dagprijzen mogen doorgeven.
 
 Een dagelijkse GitHub-actie haalt de reeks op van tankschrift.nl; het rekenwerk staat daar.
