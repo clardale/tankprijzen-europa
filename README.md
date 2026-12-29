@@ -23,7 +23,7 @@ for r in rijen:
 
 Altijd de nieuwste cijfers, met grafiek en uitleg: <https://data.clardale.com/tankprijzen>.
 
-Oostenrijk staat er sinds 23 december 2026 niet meer in. We hebben de bron (E-Control) gevraagd of we de
-dagprijzen mogen doorgeven.
+Oostenrijk staat er sinds 23 december 2026 niet meer in. De bron (E-Control) staat publicatie van de gemelde
+prijzen alleen toe op haar eigen site, spritpreisrechner.at.
 
 Een dagelijkse GitHub-actie haalt de reeks op van tankschrift.nl; het rekenwerk staat daar.
